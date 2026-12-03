@@ -1,0 +1,27 @@
+{
+ "package": "denver-bought-at-the-peak-brief-2026-12-02",
+ "pulled_at_utc": "2026-12-03T02:34:59.059597+00:00",
+ "files": [
+  {
+   "path": "data/zhvi_zip_allhomes_raw.csv",
+   "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+   "bytes": 124869546,
+   "sha256": "128c60be22bf530da2c0c2b70aada9fcb499a0d3d72bfc84a15e6b400e04639b",
+   "note": "plain csv (the .zip form of this file returns 403/404 as of 2026-12-02)"
+  },
+  {
+   "path": "data/zhvi_county_allhomes_raw.csv",
+   "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/County_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+   "bytes": 13601878,
+   "sha256": "4e548afbc01d7b35cd9f9448766345739fa9881ea776e9fb1f734284ba847521",
+   "note": "plain csv (the .zip form of this file returns 403/404 as of 2026-12-02)"
+  },
+  {
+   "path": "data/census_county_popest2024_raw.csv",
+   "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv",
+   "bytes": 1769182,
+   "sha256": "abcc8720d669e793bbfdcd440eeec37a78db3b452adbe4ccd1eadf7c72b522b9",
+   "note": "plain csv, all US counties"
+  }
+ ]
+}

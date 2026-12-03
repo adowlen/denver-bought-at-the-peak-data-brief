@@ -1,0 +1,39 @@
+PRE-FLIGHT AUDIT - denver-bought-at-the-peak-brief-2026-12-02
+==================================================================
+
+[10.1.4] Categorical exhaustiveness - full value counts, no hardcoded single-string filter
+PROP_CLASS: {"SINGLE FAMILY RESIDENCE": 164309, "CONDOMINIUMS": 42696, "RESIDENTIAL VACANT LAND": 537, "ALL OTHERS RESIDENTIAL": 483, "COUNTY EXEMPT RESIDENTIAL": 319, "DHA RESIDENTIAL": 249, "ALL OTHERS COMMERCIAL": 218, "RELIGIOUS PURPOSES RESIDENTIAL": 93, "PRIVATE SCHOOLS RESIDENTIAL": 55, "CHARITABLE RESIDENTIAL": 50, "RESIDENTIAL PARTIAL EXMP(Exempt Portion)": 44, "POLITICAL SUBDIVISION RESIDENTIAL": 16, "COUNTY EXEMPT COMMERCIAL": 10, "POLITICAL SUBDIVISION COMMERCIAL": 10, "MOBILE HOME PARKS": 7, "DUPLEXES-TRIPLEXES": 3, "CHARITABLE COMMERCIAL": 3, "STATE RESIDENTIAL   ": 3, "COMMERCIAL CONDOMINIUMS": 2, "RELIGIOUS PURPOSES COMMERCIAL": 2, "STATE EXEMPT COMMERCIAL": 1, "MULTI-UNITS (4-8)": 1, "SPECIAL PURPOSE": 1}
+sales CLASS: {"R": 170676, "O": 67743, "H": 54739, "C": 9682, "A": 6843, "L": 5249, "I": 563, "M": 499, "B": 1}
+sales INSTRUMENT top 12: {"WD": 159160, "SW": 56117, "QC": 55851, "PR": 10063, "PS": 9474, "DC": 6684, "DL": 3143, "BS": 2826, "DE": 1862, "DD": 1627, "BF": 1260, "TR": 1234}
+
+[10.1.1] Zero/null sentinel traps
+sales SALE_PRICE <= 0: 56463; SALE_PRICE null: 11 (both excluded by price_known and > 0 in the extract; neither enters any rate)
+characteristics UNITS == 0: 5230; UNITS null: 1311 (population requires UNITS >= 1; zero-unit parcels are not homes for this brief)
+characteristics year_built == 0: 0 (year_built is carried in the extract but used in no figure)
+
+[10.1.2] Boolean filter polarity - is_market_sale sample rows
+market sample:
+  INSTRUMENT  SALE_PRICE  is_market_sale  is_transfer  price_known
+0         WD   9350000.0            True        False         True
+1         SW  13500000.0            True        False         True
+2         WD  22660000.0            True        False         True
+non-market sample:
+  INSTRUMENT  SALE_PRICE  is_market_sale  is_transfer  price_known
+3         WD         0.0           False         True        False
+5         SW         0.0           False         True        False
+7         PS         0.0           False         True        False
+instruments among market sales: ['SW', 'WD']
+
+[10.1.3 + 10.1.5] Unit agreement and nullable-denominator checks
+cohort counts on the full home-parcel population: {"2015-2019": 38244, "2020": 11387, "2021": 13648, "2022": 10969, "2023": 8698, "2024": 9867, "2025-2026": 18796, "no market purchase recorded 2015+": 93305}
+ASSERT PASS: cohort categories sum to the full population (204,914); every share in the brief uses a stated full-population or purchaser-population denominator, never a null-skipping subset
+purchaser population: 111,609 (parcels with at least one priced market sale, 2015-2026)
+
+[10.2] Join hygiene and built-in control
+ZIP assignment join rate (rents brief geography): 0.9984 on 204,914 homes
+control: sales-layer last market-sale year vs parcels-layer last-sale year agree on 0.873 of 111,462 parcels with both
+disagreements: 14,187; parcels-layer year later in 0.802 of them (a later non-market transfer recorded by the assessor after the last market sale: the expected direction, since the sales-layer figure is the last MARKET sale by construction)
+
+[10.1 small numbers] Suppression rule for this package: ZIP and neighborhood shares print only at n >= 30 purchasers; counts print with every percentage. Asserted again in build_stats.py.
+
+AUDIT COMPLETE - all asserts passed

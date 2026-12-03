@@ -1,0 +1,25 @@
+{
+ "warehouse_snapshot": "2026-12-01",
+ "steps": {
+  "characteristics_rows": 213030,
+  "home_parcels": 204914,
+  "home_parcels_by_class": {
+   "SINGLE FAMILY RESIDENCE": 163126,
+   "CONDOMINIUMS": 41770,
+   "ALL OTHERS RESIDENTIAL": 18
+  },
+  "homes_with_zip": 204596,
+  "homes_zip_join_rate": 0.9984481294591877,
+  "sales_rows": 315999,
+  "market_sales_priced": 203791,
+  "homes_with_market_sale_2015plus": 111609,
+  "control_parcels_both_sources": 111462,
+  "control_last_sale_year_agreement": 0.8727189535447059,
+  "repeat_sale_pairs": 4648
+ },
+ "layer_sha256": {
+  "characteristics_clean.parquet": "7b4a38030200db9f8e450f42f85ba380381ce02a61795821b20b7a99cd3a20c8",
+  "sales_clean.parquet": "df28859ceae947998b2692bfd8b05551759642125d508e1fffefdf9f054b9e72",
+  "parcels_clean.parquet": "ecbd3cce7367677d5361f0a1639f3827e4935324ca663231a0706c4f8523ba8f"
+ }
+}

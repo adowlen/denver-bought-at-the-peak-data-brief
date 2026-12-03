@@ -1,0 +1,669 @@
+{
+ "homes_total": 204914,
+ "purchasers_total": 111609,
+ "cohort_table": [
+  {
+   "cohort": "2015-2019",
+   "parcels": 38244,
+   "share_of_homes_pct": 18.7,
+   "share_of_purchasers_pct": 34.3
+  },
+  {
+   "cohort": "2020",
+   "parcels": 11387,
+   "share_of_homes_pct": 5.6,
+   "share_of_purchasers_pct": 10.2
+  },
+  {
+   "cohort": "2021",
+   "parcels": 13648,
+   "share_of_homes_pct": 6.7,
+   "share_of_purchasers_pct": 12.2
+  },
+  {
+   "cohort": "2022",
+   "parcels": 10969,
+   "share_of_homes_pct": 5.4,
+   "share_of_purchasers_pct": 9.8
+  },
+  {
+   "cohort": "2023",
+   "parcels": 8698,
+   "share_of_homes_pct": 4.2,
+   "share_of_purchasers_pct": 7.8
+  },
+  {
+   "cohort": "2024",
+   "parcels": 9867,
+   "share_of_homes_pct": 4.8,
+   "share_of_purchasers_pct": 8.8
+  },
+  {
+   "cohort": "2025-2026",
+   "parcels": 18796,
+   "share_of_homes_pct": 9.2,
+   "share_of_purchasers_pct": 16.8
+  },
+  {
+   "cohort": "no market purchase recorded 2015+",
+   "parcels": 93305,
+   "share_of_homes_pct": 45.5,
+   "share_of_purchasers_pct": null
+  }
+ ],
+ "cohort_2020_2022": {
+  "parcels": 36004,
+  "share_of_purchasers_pct": 32.3,
+  "share_of_homes_pct": 17.6
+ },
+ "cohort_2021_2022": {
+  "parcels": 24617,
+  "share_of_purchasers_pct": 22.1,
+  "share_of_homes_pct": 12.0
+ },
+ "no_purchase_group": {
+  "parcels": 93305,
+  "share_dated_before_2015_or_undated_by_assessor_pct": 72.5
+ },
+ "analogue_missing_zhvi": 372,
+ "analogue_population": 111237,
+ "analogue_all_purchasers": {
+  "n": 111237,
+  "underwater_n": 47706,
+  "underwater_share_pct": 42.9,
+  "median_ratio": 1.016,
+  "share_under_5pct": 24.3,
+  "share_under_10pct": 8.1
+ },
+ "analogue_by_cohort": {
+  "2015-2019": {
+   "n": 38206,
+   "underwater_n": 854,
+   "underwater_share_pct": 2.2,
+   "median_ratio": 1.345,
+   "share_under_5pct": 0.0,
+   "share_under_10pct": 0.0
+  },
+  "2020": {
+   "n": 11371,
+   "underwater_n": 518,
+   "underwater_share_pct": 4.6,
+   "median_ratio": 1.168,
+   "share_under_5pct": 0.3,
+   "share_under_10pct": 0.0
+  },
+  "2021": {
+   "n": 13638,
+   "underwater_n": 5558,
+   "underwater_share_pct": 40.8,
+   "median_ratio": 1.016,
+   "share_under_5pct": 14.4,
+   "share_under_10pct": 3.3
+  },
+  "2022": {
+   "n": 10960,
+   "underwater_n": 10644,
+   "underwater_share_pct": 97.1,
+   "median_ratio": 0.901,
+   "share_under_5pct": 84.1,
+   "share_under_10pct": 49.5
+  },
+  "2023": {
+   "n": 8691,
+   "underwater_n": 8373,
+   "underwater_share_pct": 96.3,
+   "median_ratio": 0.929,
+   "share_under_5pct": 74.3,
+   "share_under_10pct": 19.8
+  },
+  "2024": {
+   "n": 9840,
+   "underwater_n": 9356,
+   "underwater_share_pct": 95.1,
+   "median_ratio": 0.932,
+   "share_under_5pct": 72.0,
+   "share_under_10pct": 12.9
+  },
+  "2025-2026": {
+   "n": 18531,
+   "underwater_n": 12403,
+   "underwater_share_pct": 66.9,
+   "median_ratio": 0.99,
+   "share_under_5pct": 11.9,
+   "share_under_10pct": 0.7
+  }
+ },
+ "analogue_2020_2022": {
+  "n": 35969,
+  "underwater_n": 16720,
+  "underwater_share_pct": 46.5,
+  "median_ratio": 1.015,
+  "share_under_5pct": 31.2,
+  "share_under_10pct": 16.3
+ },
+ "analogue_2021_2022": {
+  "n": 24598,
+  "underwater_n": 16202,
+  "underwater_share_pct": 65.9,
+  "median_ratio": 0.963,
+  "share_under_5pct": 45.5,
+  "share_under_10pct": 23.9
+ },
+ "analogue_2023_plus": {
+  "n": 37062,
+  "underwater_n": 30132,
+  "underwater_share_pct": 81.3,
+  "median_ratio": 0.962,
+  "share_under_5pct": 42.5,
+  "share_under_10pct": 8.4
+ },
+ "analogue_control_pre2020": {
+  "n": 38206,
+  "underwater_n": 854,
+  "underwater_share_pct": 2.2,
+  "median_ratio": 1.345,
+  "share_under_5pct": 0.0,
+  "share_under_10pct": 0.0
+ },
+ "analogue_est_underwater_owners": 47706,
+ "analogue_zip_top5": [
+  {
+   "zip": "80203",
+   "n": 3130,
+   "underwater_n": 2603,
+   "underwater_share_pct": 83.2,
+   "median_ratio": 0.934,
+   "share_under_5pct": 56.6,
+   "share_under_10pct": 39.7
+  },
+  {
+   "zip": "80202",
+   "n": 3036,
+   "underwater_n": 2329,
+   "underwater_share_pct": 76.7,
+   "median_ratio": 0.96,
+   "share_under_5pct": 44.6,
+   "share_under_10pct": 29.8
+  },
+  {
+   "zip": "80247",
+   "n": 2704,
+   "underwater_n": 1563,
+   "underwater_share_pct": 57.8,
+   "median_ratio": 0.96,
+   "share_under_5pct": 46.6,
+   "share_under_10pct": 35.2
+  },
+  {
+   "zip": "80218",
+   "n": 3311,
+   "underwater_n": 1895,
+   "underwater_share_pct": 57.2,
+   "median_ratio": 0.98,
+   "share_under_5pct": 37.0,
+   "share_under_10pct": 14.1
+  },
+  {
+   "zip": "80214",
+   "n": 45,
+   "underwater_n": 25,
+   "underwater_share_pct": 55.6,
+   "median_ratio": 0.998,
+   "share_under_5pct": 8.9,
+   "share_under_10pct": 0.0
+  }
+ ],
+ "analogue_zip_bottom5": [
+  {
+   "zip": "80246",
+   "n": 878,
+   "underwater_n": 279,
+   "underwater_share_pct": 31.8,
+   "median_ratio": 1.043,
+   "share_under_5pct": 8.0,
+   "share_under_10pct": 0.0
+  },
+  {
+   "zip": "80210",
+   "n": 6620,
+   "underwater_n": 2052,
+   "underwater_share_pct": 31.0,
+   "median_ratio": 1.053,
+   "share_under_5pct": 4.3,
+   "share_under_10pct": 0.0
+  },
+  {
+   "zip": "80206",
+   "n": 4585,
+   "underwater_n": 1244,
+   "underwater_share_pct": 27.1,
+   "median_ratio": 1.072,
+   "share_under_5pct": 5.1,
+   "share_under_10pct": 0.0
+  },
+  {
+   "zip": "80230",
+   "n": 1488,
+   "underwater_n": 363,
+   "underwater_share_pct": 24.4,
+   "median_ratio": 1.124,
+   "share_under_5pct": 8.6,
+   "share_under_10pct": 2.5
+  },
+  {
+   "zip": "80209",
+   "n": 4958,
+   "underwater_n": 333,
+   "underwater_share_pct": 6.7,
+   "median_ratio": 1.101,
+   "share_under_5pct": 0.0,
+   "share_under_10pct": 0.0
+  }
+ ],
+ "analogue_neighborhood_top5": [
+  {
+   "neighborhood": "N CAPITOL HILL",
+   "n": 439,
+   "underwater_n": 359,
+   "underwater_share_pct": 81.8,
+   "median_ratio": 0.934,
+   "share_under_5pct": 56.9,
+   "share_under_10pct": 36.4
+  },
+  {
+   "neighborhood": "COMMONS",
+   "n": 1029,
+   "underwater_n": 841,
+   "underwater_share_pct": 81.7,
+   "median_ratio": 0.963,
+   "share_under_5pct": 40.0,
+   "share_under_10pct": 25.9
+  },
+  {
+   "neighborhood": "CAPITOL HILL S",
+   "n": 1584,
+   "underwater_n": 1237,
+   "underwater_share_pct": 78.1,
+   "median_ratio": 0.934,
+   "share_under_5pct": 55.2,
+   "share_under_10pct": 38.1
+  },
+  {
+   "neighborhood": "LODO",
+   "n": 733,
+   "underwater_n": 543,
+   "underwater_share_pct": 74.1,
+   "median_ratio": 0.96,
+   "share_under_5pct": 43.7,
+   "share_under_10pct": 29.7
+  },
+  {
+   "neighborhood": "CBD",
+   "n": 997,
+   "underwater_n": 738,
+   "underwater_share_pct": 74.0,
+   "median_ratio": 0.957,
+   "share_under_5pct": 48.1,
+   "share_under_10pct": 32.1
+  }
+ ],
+ "analogue_neighborhood_bottom5": [
+  {
+   "neighborhood": "S COUNTRY CLUB",
+   "n": 38,
+   "underwater_n": 2,
+   "underwater_share_pct": 5.3,
+   "median_ratio": 1.133,
+   "share_under_5pct": 0.0,
+   "share_under_10pct": 0.0
+  },
+  {
+   "neighborhood": "W WASHINGTON PARK",
+   "n": 305,
+   "underwater_n": 14,
+   "underwater_share_pct": 4.6,
+   "median_ratio": 1.101,
+   "share_under_5pct": 0.0,
+   "share_under_10pct": 0.0
+  },
+  {
+   "neighborhood": "BELCARO",
+   "n": 88,
+   "underwater_n": 4,
+   "underwater_share_pct": 4.5,
+   "median_ratio": 1.189,
+   "share_under_5pct": 0.0,
+   "share_under_10pct": 0.0
+  },
+  {
+   "neighborhood": "POLO FIELD",
+   "n": 126,
+   "underwater_n": 5,
+   "underwater_share_pct": 4.0,
+   "median_ratio": 1.036,
+   "share_under_5pct": 0.0,
+   "share_under_10pct": 0.0
+  },
+  {
+   "neighborhood": "STOKES",
+   "n": 79,
+   "underwater_n": 3,
+   "underwater_share_pct": 3.8,
+   "median_ratio": 1.238,
+   "share_under_5pct": 0.0,
+   "share_under_10pct": 0.0
+  }
+ ],
+ "repeat_sales": {
+  "pairs": 4648,
+  "median_change_pct": 4.5,
+  "share_below_purchase_pct": 37.0,
+  "median_hold_months": 41.4,
+  "buy_2021": {
+   "n": 2544,
+   "median_change_pct": 8.8,
+   "share_below_purchase_pct": 26.5
+  },
+  "buy_2022": {
+   "n": 2104,
+   "median_change_pct": 0.0,
+   "share_below_purchase_pct": 49.8
+  }
+ },
+ "county_table": [
+  {
+   "county": "Denver",
+   "zhvi_jan_2020": 439761,
+   "peak_month": "2022-06",
+   "zhvi_peak": 597850,
+   "zhvi_latest": 524678,
+   "runup_jan2020_to_peak_pct": 35.9,
+   "peak_to_latest_pct": -12.2,
+   "parcl_listing_share_pct": 21.5,
+   "pop_growth_2020_2024_pct": 1.9
+  },
+  {
+   "county": "Arapahoe",
+   "zhvi_jan_2020": 393464,
+   "peak_month": "2022-07",
+   "zhvi_peak": 553101,
+   "zhvi_latest": 497726,
+   "runup_jan2020_to_peak_pct": 40.6,
+   "peak_to_latest_pct": -10.0,
+   "parcl_listing_share_pct": 19.2,
+   "pop_growth_2020_2024_pct": 1.8
+  },
+  {
+   "county": "Douglas",
+   "zhvi_jan_2020": 521125,
+   "peak_month": "2022-06",
+   "zhvi_peak": 754482,
+   "zhvi_latest": 691222,
+   "runup_jan2020_to_peak_pct": 44.8,
+   "peak_to_latest_pct": -8.4,
+   "parcl_listing_share_pct": 15.8,
+   "pop_growth_2020_2024_pct": 10.1
+  },
+  {
+   "county": "El Paso",
+   "zhvi_jan_2020": 335888,
+   "peak_month": "2022-07",
+   "zhvi_peak": 480351,
+   "zhvi_latest": 440950,
+   "runup_jan2020_to_peak_pct": 43.0,
+   "peak_to_latest_pct": -8.2,
+   "parcl_listing_share_pct": 18.4,
+   "pop_growth_2020_2024_pct": 2.9
+  },
+  {
+   "county": "Pueblo",
+   "zhvi_jan_2020": 197799,
+   "peak_month": "2022-07",
+   "zhvi_peak": 301163,
+   "zhvi_latest": 278176,
+   "runup_jan2020_to_peak_pct": 52.3,
+   "peak_to_latest_pct": -7.6,
+   "parcl_listing_share_pct": 13.6,
+   "pop_growth_2020_2024_pct": 1.0
+  },
+  {
+   "county": "Boulder",
+   "zhvi_jan_2020": 550137,
+   "peak_month": "2022-06",
+   "zhvi_peak": 775847,
+   "zhvi_latest": 705628,
+   "runup_jan2020_to_peak_pct": 41.0,
+   "peak_to_latest_pct": -9.1,
+   "parcl_listing_share_pct": 10.7,
+   "pop_growth_2020_2024_pct": -0.2
+  },
+  {
+   "county": "Weld",
+   "zhvi_jan_2020": 380186,
+   "peak_month": "2022-07",
+   "zhvi_peak": 524255,
+   "zhvi_latest": 483626,
+   "runup_jan2020_to_peak_pct": 37.9,
+   "peak_to_latest_pct": -7.7,
+   "parcl_listing_share_pct": 12.3,
+   "pop_growth_2020_2024_pct": 12.4
+  },
+  {
+   "county": "Mesa",
+   "zhvi_jan_2020": 275065,
+   "peak_month": "2026-06",
+   "zhvi_peak": 427151,
+   "zhvi_latest": 425285,
+   "runup_jan2020_to_peak_pct": 55.3,
+   "peak_to_latest_pct": -0.4,
+   "parcl_listing_share_pct": null,
+   "pop_growth_2020_2024_pct": 3.6
+  },
+  {
+   "county": "Larimer",
+   "zhvi_jan_2020": 414236,
+   "peak_month": "2022-07",
+   "zhvi_peak": 563167,
+   "zhvi_latest": 541894,
+   "runup_jan2020_to_peak_pct": 36.0,
+   "peak_to_latest_pct": -3.8,
+   "parcl_listing_share_pct": null,
+   "pop_growth_2020_2024_pct": 4.3
+  }
+ ],
+ "ranking_tests": {
+  "counties_with_parcl": 7,
+  "spearman_parcl_vs_peak_decline": {
+   "rho": 0.57,
+   "p": 0.18
+  },
+  "spearman_parcl_vs_runup": {
+   "rho": -0.32,
+   "p": 0.482
+  },
+  "spearman_parcl_vs_pop_growth": {
+   "rho": 0.14,
+   "p": 0.76
+  }
+ },
+ "population": {
+  "counties": [
+   {
+    "county": "Denver",
+    "pop_base_2020": 715513,
+    "pop_2024": 729019,
+    "growth_pct": 1.9
+   },
+   {
+    "county": "Arapahoe",
+    "pop_base_2020": 655077,
+    "pop_2024": 666918,
+    "growth_pct": 1.8
+   },
+   {
+    "county": "Douglas",
+    "pop_base_2020": 357990,
+    "pop_2024": 393995,
+    "growth_pct": 10.1
+   },
+   {
+    "county": "El Paso",
+    "pop_base_2020": 731781,
+    "pop_2024": 752772,
+    "growth_pct": 2.9
+   },
+   {
+    "county": "Pueblo",
+    "pop_base_2020": 168162,
+    "pop_2024": 169866,
+    "growth_pct": 1.0
+   },
+   {
+    "county": "Boulder",
+    "pop_base_2020": 330770,
+    "pop_2024": 330262,
+    "growth_pct": -0.2
+   },
+   {
+    "county": "Weld",
+    "pop_base_2020": 328986,
+    "pop_2024": 369745,
+    "growth_pct": 12.4
+   },
+   {
+    "county": "Mesa",
+    "pop_base_2020": 155705,
+    "pop_2024": 161260,
+    "growth_pct": 3.6
+   },
+   {
+    "county": "Larimer",
+    "pop_base_2020": 359065,
+    "pop_2024": 374574,
+    "growth_pct": 4.3
+   }
+  ],
+  "colorado_growth_pct": 3.2,
+  "colorado_base_2020": 5775324,
+  "colorado_2024": 5957493
+ },
+ "enrollment": {
+  "source": "Colorado Department of Education, Pupil Membership Statistics page and January 13, 2026 enrollment news release (fall 2025 October count), read 2026-12-02",
+  "state_pk12_membership": {
+   "fall_2022": 882933,
+   "fall_2023": 881464,
+   "fall_2024": 881065,
+   "fall_2025": 870793
+  },
+  "fall_2025_change_pct_vs_2024": -1.2,
+  "cde_stated_drivers": [
+   "declining school-aged population (CDE, Jan 13 2026 release)",
+   "declining number of births statewide across the last two decades (Colorado State Demography Office, cited by CDE)",
+   "Colorado trends mirror national declines in PK-12 enrollment (CDE)"
+  ],
+  "district_level_status": "NOT RETRIEVED: CDE LEA-level XLSX downloads block scripted access from this machine (403 / connection reset, 2026-12-02). District-level enrollment test not run; recorded as a data gap.",
+  "change_fall2022_to_fall2025_pct": -1.4
+ },
+ "price_to_rent": {
+  "oct_2019": {
+   "zhvi": 434781,
+   "zori_monthly": 1549.06,
+   "price_to_annual_rent": 23.4,
+   "gross_yield_pct": 4.28
+  },
+  "oct_2026": {
+   "zhvi": 524678,
+   "zori_monthly": 1884.41,
+   "price_to_annual_rent": 23.2,
+   "gross_yield_pct": 4.31
+  },
+  "note": "ZHVI Denver County over ZORI Denver metro all-homes; two modeled indexes, Denver area only"
+ },
+ "neighborhood_price_windows": {
+  "neighborhoods_reported": 128,
+  "median_change_pct": -2.5,
+  "steepest_declines": [
+   {
+    "neighborhood": "HUTCHINSON HLS",
+    "n_peak_window": 93,
+    "median_price_2021_2022": 584900,
+    "n_recent": 60,
+    "median_price_2025_2026": 344950,
+    "change_pct": -41.0
+   },
+   {
+    "neighborhood": "ARAPAHOE SQUARE",
+    "n_peak_window": 80,
+    "median_price_2021_2022": 567500,
+    "n_recent": 34,
+    "median_price_2025_2026": 417500,
+    "change_pct": -26.4
+   },
+   {
+    "neighborhood": "GATEWAY N",
+    "n_peak_window": 454,
+    "median_price_2021_2022": 469880,
+    "n_recent": 116,
+    "median_price_2025_2026": 350000,
+    "change_pct": -25.5
+   }
+  ],
+  "largest_gains": [
+   {
+    "neighborhood": "N CONGRESS PK",
+    "n_peak_window": 281,
+    "median_price_2021_2022": 495000,
+    "n_recent": 150,
+    "median_price_2025_2026": 622500,
+    "change_pct": 25.8
+   },
+   {
+    "neighborhood": "LYNWOOD",
+    "n_peak_window": 33,
+    "median_price_2021_2022": 420000,
+    "n_recent": 37,
+    "median_price_2025_2026": 575000,
+    "change_pct": 36.9
+   },
+   {
+    "neighborhood": "CRESTMOOR",
+    "n_peak_window": 119,
+    "median_price_2021_2022": 1015000,
+    "n_recent": 96,
+    "median_price_2025_2026": 1432500,
+    "change_pct": 41.1
+   }
+  ],
+  "citywide_median_2021_2022": 540000,
+  "citywide_median_2025_2026": 525000,
+  "citywide_change_pct": -2.8
+ },
+ "seasonality_sales": {
+  "years_pooled": [
+   2017,
+   2018,
+   2019,
+   2023,
+   2024,
+   2025
+  ],
+  "median_price_index_by_month": {
+   "1": 0.901,
+   "2": 0.963,
+   "3": 0.976,
+   "4": 1.034,
+   "5": 1.034,
+   "6": 1.073,
+   "7": 0.994,
+   "8": 0.987,
+   "9": 0.976,
+   "10": 0.981,
+   "11": 1.019,
+   "12": 1.0
+  },
+  "nov_dec_index": 1.01,
+  "jun_jul_index": 1.033,
+  "sales_in_nov_dec_share_pct": 15.8,
+  "basis": "Denver home market sales, price relative to the same year's median; the two-month indices are pooled medians over both months' sales; transaction prices, not asking prices"
+ }
+}

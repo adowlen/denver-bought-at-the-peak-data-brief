@@ -1,0 +1,16 @@
+{
+ "source": "Colorado Department of Education, Pupil Membership Statistics page and January 13, 2026 enrollment news release (fall 2025 October count), read 2026-12-02",
+ "state_pk12_membership": {
+  "fall_2022": 882933,
+  "fall_2023": 881464,
+  "fall_2024": 881065,
+  "fall_2025": 870793
+ },
+ "fall_2025_change_pct_vs_2024": -1.2,
+ "cde_stated_drivers": [
+  "declining school-aged population (CDE, Jan 13 2026 release)",
+  "declining number of births statewide across the last two decades (Colorado State Demography Office, cited by CDE)",
+  "Colorado trends mirror national declines in PK-12 enrollment (CDE)"
+ ],
+ "district_level_status": "NOT RETRIEVED: CDE LEA-level XLSX downloads block scripted access from this machine (403 / connection reset, 2026-12-02). District-level enrollment test not run; recorded as a data gap."
+}
